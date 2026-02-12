@@ -1,0 +1,73 @@
+.study-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.weekly-total {
+    margin-left: auto;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent-blue);
+    background: var(--hover-bg);
+    padding: 4px 8px;
+    border-radius: 8px;
+}
+
+.chart-container {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex: 1;
+    padding-top: 20px;
+    padding-bottom: 5px;
+}
+
+.chart-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    justify-content: flex-end;
+    flex: 1;
+}
+
+.bar-wrapper {
+    width: 12px;
+    /* Thin, sleek bars */
+    height: 100%;
+    background-color: rgba(226, 232, 240, 0.3);
+    /* Subtle track */
+    border-radius: 10px;
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+}
+
+.bar {
+    width: 100%;
+    border-radius: 10px;
+    min-height: 4px;
+    /* Ensure non-zero activity is visible */
+}
+
+.day-label {
+    margin-top: 8px;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.tooltip {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--text-primary);
+    color: white;
+    padding: 4px 6px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    margin-bottom: 4px;
+    pointer-events: none;
+    white-space: nowrap;
+}

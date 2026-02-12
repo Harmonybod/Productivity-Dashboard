@@ -1,0 +1,104 @@
+.dashboard-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: transparent;
+}
+
+.dashboard-header {
+    margin-bottom: 2rem;
+}
+
+.dashboard-header h1 {
+    font-size: 2.5rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.dashboard-header .date {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto auto;
+    gap: 1.5rem;
+}
+
+/* Grid Areas */
+/* Grid Areas */
+.task-widget {
+    grid-area: tasks;
+}
+
+.goals-widget {
+    grid-area: goals;
+}
+
+.study-widget {
+    grid-area: study;
+}
+
+.calendar-widget {
+    grid-area: calendar;
+}
+
+.chart-widget {
+    grid-area: chart;
+}
+
+.quote-widget {
+    grid-area: quote;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    grid-template-areas:
+        "tasks tasks goals"
+        "tasks tasks study"
+        "calendar chart quote";
+}
+
+.widget {
+    background: var(--card-bg);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+    height: 100%;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+@media (max-width: 1024px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "tasks tasks"
+            "goals study"
+            "calendar chart"
+            "quote quote";
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "goals"
+            "tasks"
+            "study"
+            "calendar"
+            "chart"
+            "quote";
+    }
+
+    .task-widget {
+        min-height: 400px;
+    }
+}

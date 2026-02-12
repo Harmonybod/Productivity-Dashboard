@@ -1,0 +1,14 @@
+/* App.css can remain empty or used for specific App wrapper styles if needed */
+.App {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .App {
+    padding: 1rem;
+  }
+}

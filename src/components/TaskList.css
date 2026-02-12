@@ -1,0 +1,123 @@
+.task-list-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.task-header h3 {
+    font-size: 1.25rem;
+    color: var(--text-primary);
+}
+
+.task-count {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    background: var(--hover-bg);
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+
+.add-task-form {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.add-task-form input {
+    flex: 1;
+    padding: 10px 14px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    background: var(--bg-color);
+    color: var(--text-primary);
+    font-family: inherit;
+    transition: border-color 0.2s;
+}
+
+.add-task-form input:focus {
+    outline: none;
+    border-color: var(--accent-blue);
+}
+
+.add-task-form button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    background: var(--accent-blue);
+    color: white;
+    border: none;
+    border-radius: var(--radius-md);
+    transition: background-color 0.2s;
+}
+
+.add-task-form button:hover {
+    background: #3b82f6;
+    /* Blue 500 */
+}
+
+.task-items {
+    list-style: none;
+    overflow-y: auto;
+    flex: 1;
+    padding-right: 4px;
+    /* Space for scrollbar */
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--bg-color);
+    cursor: pointer;
+    transition: background-color 0.2s;
+    border-radius: 8px;
+}
+
+.task-item:hover {
+    background-color: rgba(241, 245, 249, 0.5);
+    padding-left: 8px;
+    padding-right: 8px;
+    margin-left: -8px;
+    margin-right: -8px;
+}
+
+.checkbox-wrapper {
+    margin-right: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.custom-checkbox {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #cbd5e1;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.custom-checkbox.checked {
+    background-color: var(--accent-green);
+    border-color: var(--accent-green);
+}
+
+.task-text {
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    transition: color 0.2s, text-decoration 0.2s;
+}
+
+.task-item.completed .task-text {
+    text-decoration: line-through;
+    color: var(--text-secondary);
+}

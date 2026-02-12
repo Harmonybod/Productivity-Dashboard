@@ -1,0 +1,134 @@
+.study-page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background-color: var(--bg-color);
+    transition: background-color 0.3s ease;
+    position: relative;
+}
+
+.nav-absolute {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+}
+
+.study-card {
+    width: 100%;
+    max-width: 500px;
+    background-color: var(--card-bg);
+    padding: 3rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    animation: fadeInUp 0.5s ease-out;
+}
+
+.study-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+    border-bottom: 2px solid var(--accent-purple);
+    padding-bottom: 0.25rem;
+}
+
+.study-subtitle {
+    color: var(--text-secondary);
+    margin-bottom: 3rem;
+}
+
+.timer-container {
+    position: relative;
+    width: 18rem;
+    height: 18rem;
+    margin-bottom: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.timer-svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+}
+
+.timer-text {
+    font-size: 4rem;
+    font-family: monospace;
+    font-weight: 700;
+    color: var(--text-primary);
+    z-index: 10;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+}
+
+.btn-toggle {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    background-color: var(--text-primary);
+    color: var(--bg-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s;
+    box-shadow: var(--shadow-md);
+}
+
+.btn-toggle:hover {
+    transform: scale(1.1);
+}
+
+.btn-reset {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    background-color: var(--hover-bg);
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.btn-reset:hover {
+    background-color: var(--border-color);
+}
+
+.btn-save-session {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--accent-green);
+    color: white;
+    border-radius: var(--radius-lg);
+    font-size: 1.125rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: opacity 0.2s, box-shadow 0.2s;
+}
+
+.btn-save-session:hover {
+    opacity: 0.9;
+    box-shadow: var(--shadow-md);
+}

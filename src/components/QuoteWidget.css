@@ -1,0 +1,44 @@
+.quote-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    text-align: center;
+    background: var(--card-bg);
+    border-radius: var(--radius-lg);
+    height: 100%;
+    position: relative;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    transition: background-color 0.3s ease;
+}
+
+.quote-icon {
+    color: var(--accent-blue);
+    margin-bottom: 1rem;
+    opacity: 0.5;
+}
+
+.quote-content {
+    min-height: 80px;
+    /* Prevent layout shift */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.quote-text {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+.quote-author {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    display: block;
+}

@@ -1,0 +1,60 @@
+.reminders-container {
+    height: 100%;
+}
+
+.reminders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.reminder-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: var(--radius-md);
+    background: var(--bg-color);
+    border: 1px solid transparent;
+    transition: transform 0.2s;
+}
+
+.reminder-item:hover {
+    transform: translateX(4px);
+    border-color: var(--border-color);
+}
+
+.reminder-item.urgent {
+    background: rgba(167, 139, 250, 0.1);
+    /* Slight purple tint */
+}
+
+.reminder-icon {
+    margin-right: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--accent-blue);
+    border-radius: 50%;
+}
+
+.reminder-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.reminder-title {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.reminder-date {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
